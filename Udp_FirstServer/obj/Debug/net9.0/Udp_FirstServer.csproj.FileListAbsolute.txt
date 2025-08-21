@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\Inventory\Udp_FirstServer\Udp_FirstServer\obj\Debug\net9.0\Udp_FirstServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Inventory\Udp_FirstServer\Udp_FirstServer\obj\Debug\net9.0\Udp_FirstServer.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Inventory\Udp_FirstServer\Udp_FirstServer\obj\Debug\net9.0\Udp_FirstServer.AssemblyInfo.cs
+C:\Users\user\Desktop\Inventory\Udp_FirstServer\Udp_FirstServer\obj\Debug\net9.0\Udp_FirstServer.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Inventory\Udp_FirstServer\Udp_FirstServer\bin\Debug\net9.0\Udp_FirstServer.exe
+C:\Users\user\Desktop\Inventory\Udp_FirstServer\Udp_FirstServer\bin\Debug\net9.0\Udp_FirstServer.deps.json
+C:\Users\user\Desktop\Inventory\Udp_FirstServer\Udp_FirstServer\bin\Debug\net9.0\Udp_FirstServer.runtimeconfig.json
+C:\Users\user\Desktop\Inventory\Udp_FirstServer\Udp_FirstServer\bin\Debug\net9.0\Udp_FirstServer.dll
+C:\Users\user\Desktop\Inventory\Udp_FirstServer\Udp_FirstServer\bin\Debug\net9.0\Udp_FirstServer.pdb
+C:\Users\user\Desktop\Inventory\Udp_FirstServer\Udp_FirstServer\obj\Debug\net9.0\Udp_FirstServer.dll
+C:\Users\user\Desktop\Inventory\Udp_FirstServer\Udp_FirstServer\obj\Debug\net9.0\refint\Udp_FirstServer.dll
+C:\Users\user\Desktop\Inventory\Udp_FirstServer\Udp_FirstServer\obj\Debug\net9.0\Udp_FirstServer.pdb
+C:\Users\user\Desktop\Inventory\Udp_FirstServer\Udp_FirstServer\obj\Debug\net9.0\Udp_FirstServer.genruntimeconfig.cache
+C:\Users\user\Desktop\Inventory\Udp_FirstServer\Udp_FirstServer\obj\Debug\net9.0\ref\Udp_FirstServer.dll
